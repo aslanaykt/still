@@ -486,6 +486,7 @@ button{touch-action:manipulation}
   #looks{bottom:14px}
 }
 @media (max-width:380px){#session.cam .tl>span{display:none}}
+#consent h4{text-wrap:balance}#consent li{text-wrap:pretty}
 </style>
 </head>
 <body>
@@ -593,7 +594,7 @@ button{touch-action:manipulation}
 <div id="studyHud" hidden><span class="k"></span><span class="t"></span><button class="hb" id="studySkip">Couldn't do it →</button></div>
 <div id="sus" class="ov" hidden><div class="c wide"><div class="eb">AFTER THE TASKS · 1 = STRONGLY DISAGREE · 5 = STRONGLY AGREE</div><div id="susQ"></div><div class="sq"><span>11. I felt watched by STILL.</span><select id="susWatch"><option>1</option><option>2</option><option selected>3</option><option>4</option><option>5</option></select></div><textarea id="susFeel" placeholder="One sentence: what did you feel?"></textarea><div class="row"><button class="hb p" id="susSave">Save CSV</button></div></div></div>
 <div id="toast"></div>
-<script src="app.js?v=2"></script>
+<script src="app.js?v=3"></script>
 <script>
 /* while STILL is open, the desk behind it cannot be reached with the keyboard */
 {const d=document.getElementById("desk"),f=()=>{d.inert=document.body.classList.contains("in")};new MutationObserver(f).observe(document.body,{attributes:true,attributeFilter:["class"]});f()}
